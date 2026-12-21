@@ -1,0 +1,465 @@
+{
+  "slug": "dove-campaign",
+  "title": "Dove",
+  "width": 1024,
+  "height": 2531,
+  "background": "#ffffff",
+  "blocks": [
+    {
+      "type": "image",
+      "x": 117,
+      "y": 38,
+      "w": 169,
+      "h": 169,
+      "z": 301,
+      "src": "/img/c4a5e55a-db8b11.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 338,
+      "y": 77,
+      "w": 559,
+      "h": 22,
+      "z": 302,
+      "style": {
+        "text-align": "left",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>&nbsp;</p>"
+    },
+    {
+      "type": "text",
+      "x": 378,
+      "y": 105,
+      "w": 480,
+      "h": 38,
+      "z": 303,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>Business Problem: How does Dove, a brand built on defining beauty, navigate the AI landscape? </p>"
+    },
+    {
+      "type": "text",
+      "x": 195,
+      "y": 195,
+      "w": 611,
+      "h": 118,
+      "z": 304,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>The simple solution: Why can’t we just do the easiest thing and make a post saying ‘don’t use AI to change your appearance’? </p>\n<p>I found that AI isn’t the real problem, but instead the comparison culture that men feel stuck in. We need to create a culture where men can convert comparison to compliments that build confidence.</p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "text",
+      "x": 52,
+      "y": 299,
+      "w": 702,
+      "h": 130,
+      "z": 309,
+      "style": {
+        "text-align": "left",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>&nbsp;</p>\n<p style=\"color:#2b1b1b;font-size:14px;font-weight:600\"><span style=\"font-weight:600;font-size:14px;font-style:normal;color:#2b1b1b\">Landscape:</span></p>\n<p style=\"color:#2b1b1b;font-size:14px;font-weight:600\"><span style=\"font-weight:600;font-size:14px;font-style:normal;color:#2b1b1b\">Men are increasingly embracing a culture of looking beautiful, and their spending on beauty products is outgrowing that of women. That focus has led to cultural trends such as ‘looksmaxxing’ where men attempt to perfect their features in order to ‘mog’ other men, creating a culture where your worth is determined by being more or less attractive than someone else according to AI algorithmic standards. </span></p>"
+    },
+    {
+      "type": "image",
+      "x": 30,
+      "y": 462,
+      "w": 373,
+      "h": 201,
+      "z": 323,
+      "rock": true,
+      "src": "/img/1ef69bcc-c7dd01.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 835,
+      "y": 467,
+      "w": 114,
+      "h": 176,
+      "z": 312,
+      "src": "/img/a035e8cb-b85a5e.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 686,
+      "y": 506,
+      "w": 133,
+      "h": 176,
+      "z": 313,
+      "src": "/img/2a309d6c-3d363c.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 64,
+      "y": 534,
+      "w": 252,
+      "h": 82,
+      "z": 310,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "12px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "14px",
+        "padding-top": "6px"
+      },
+      "html": "<p>“The male grooming industry is projected to be worth a staggering $115 billion by 2028...With Gen Z Men driving the growth”</p>\n<p><a href=\"https://www.cnn.com/style/male-grooming-industry-booming\" target=\"_blank\" rel=\"noopener\">CNN</a></p>"
+    },
+    {
+      "type": "image",
+      "x": 542,
+      "y": 565,
+      "w": 134,
+      "h": 176,
+      "z": 314,
+      "src": "/img/2a39dc27-491e0e.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 400,
+      "y": 604,
+      "w": 133,
+      "h": 176,
+      "z": 315,
+      "src": "/img/4326fe62-bd7b4c.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 129,
+      "y": 637,
+      "w": 143,
+      "h": 234,
+      "z": 316,
+      "src": "/img/d9808eae-e42b07.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 648,
+      "y": 702,
+      "w": 249,
+      "h": 249,
+      "z": 324,
+      "rock": true,
+      "src": "/img/39f7d8a4-7cb641.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 674,
+      "y": 789,
+      "w": 195,
+      "h": 82,
+      "z": 311,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "12px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "14px",
+        "padding-top": "6px"
+      },
+      "html": "<p>“Men are increasingly subject to the demands of a culture preoccupied with looking good.” </p>\n<p><a href=\"https://theconversation.com/men-are-embracing-beauty-culture-many-of-them-just-refuse-to-call-it-that-274181\" target=\"_blank\" rel=\"noopener\">THE CONVERSATION</a></p>"
+    },
+    {
+      "type": "image",
+      "x": 326,
+      "y": 793,
+      "w": 277,
+      "h": 207,
+      "z": 325,
+      "rock": true,
+      "src": "/img/7c52f4e5-fb6748.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 349,
+      "y": 871,
+      "w": 233,
+      "h": 62,
+      "z": 317,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "12px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "14px",
+        "padding-top": "6px"
+      },
+      "html": "<p>“Itkinda sucks being compared, especially by things I can’t control like my height.” - Eli, 24</p>"
+    },
+    {
+      "type": "image",
+      "x": 53,
+      "y": 885,
+      "w": 233,
+      "h": 233,
+      "z": 326,
+      "rock": true,
+      "src": "/img/b51842fa-1c25ae.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 351,
+      "y": 968,
+      "w": 611,
+      "h": 198,
+      "z": 305,
+      "style": {
+        "color": "#000000",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "700",
+        "text-align": "right",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p><span style=\"color:#2f63cb\">Insights: </span><span style=\"color:#2b1b1b\">\n\n</span>Comparison culture is a constant stream of being told ‘you’re not good enough yet’ which erodes confidence and fuels insecurities. \n\nMen who want to feel valuable and have been stuck comparing themselves to other men are now turning to AI to determine their worth, but these AI’s don’t create confidence, they feed insecurities. \n\nIn the face of empty AI affirmation, genuine compliments build genuine confidence but men live in a world where those compliments are few and far between.<span style=\"color:#2b1b1b\"> \n</span></p>"
+    },
+    {
+      "type": "text",
+      "x": 91,
+      "y": 988,
+      "w": 169,
+      "h": 68,
+      "z": 318,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "12px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "14px",
+        "padding-top": "6px"
+      },
+      "html": "<p>“AI&#x27;s default flattery can hinder genuine personal growth”.</p>\n<p><a href=\"https://www.psychologytoday.com/us/blog/human-centered-technology/202507/hey-ai-stop-flattering-me\" target=\"_blank\" rel=\"noopener\">PSYCHOLOGY TODAY</a></p>"
+    },
+    {
+      "type": "image",
+      "x": 113,
+      "y": 1085,
+      "w": 225,
+      "h": 168,
+      "z": 332,
+      "rock": true,
+      "src": "/img/0aaeb13c-16b10b.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 117,
+      "y": 1135,
+      "w": 208,
+      "h": 68,
+      "z": 319,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "12px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "14px",
+        "padding-top": "6px"
+      },
+      "html": "<p>“AI use was significantly associated with greater depressive symptoms”</p>\n<p><a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0165032725004896\" target=\"_blank\" rel=\"noopener\">SCIENCE DIRECT</a></p>"
+    },
+    {
+      "type": "image",
+      "x": 603,
+      "y": 1248,
+      "w": 339,
+      "h": 191,
+      "z": 322,
+      "src": "/img/81df6ea0-9dc537.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 65,
+      "y": 1271,
+      "w": 441,
+      "h": 48,
+      "z": 320,
+      "style": {
+        "color": "#2f63cb",
+        "font-size": "12px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "14px",
+        "padding-top": "6px"
+      },
+      "html": "<p>“When you compliment your guy friends you make sure bro has a good day and does everything with the confidence of a thousand suns.” - Ben, 23</p>"
+    },
+    {
+      "type": "image",
+      "x": 213,
+      "y": 1352,
+      "w": 338,
+      "h": 145,
+      "z": 333,
+      "rock": true,
+      "src": "/img/03eb06c1-d9c1dd.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 259,
+      "y": 1394,
+      "w": 247,
+      "h": 62,
+      "z": 321,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "12px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "14px",
+        "padding-top": "6px"
+      },
+      "html": "<p>“I’d perfer a compliment from a real person over AI. AI compliments don’t mean as much as from a real person.” - Eli, 24</p>"
+    },
+    {
+      "type": "image",
+      "x": 45,
+      "y": 1508,
+      "w": 149,
+      "h": 149,
+      "z": 327,
+      "src": "/img/7cacea7b-c862d6.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 170,
+      "y": 1547,
+      "w": 480,
+      "h": 118,
+      "z": 306,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>Strategic Karen</p>\n<p>Dove will inspire men 18–25, who are increasingly turning to AI and algorithmic systems to define their beauty, to find it outside of comparison by creating a culture where men are comfortable complimenting each other.</p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "text",
+      "x": 507,
+      "y": 1703,
+      "w": 480,
+      "h": 22,
+      "z": 307,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>The Idea: Call Your Boys Beautiful</p>"
+    },
+    {
+      "type": "image",
+      "x": 75,
+      "y": 1746,
+      "w": 224.5,
+      "h": 360,
+      "z": 328,
+      "src": "/img/e4d60c97-5471f5.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 689,
+      "y": 1746,
+      "w": 243.6,
+      "h": 360,
+      "z": 329,
+      "src": "/img/f65ada51-51a045.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 338,
+      "y": 1816,
+      "w": 336,
+      "h": 220,
+      "z": 330,
+      "src": "/img/45fe4520-d765e8.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 222,
+      "y": 2119,
+      "w": 389,
+      "h": 112,
+      "z": 331,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>A multi-channel campaign built around using Dove&#x27;s ownership of Real Beauty to invite men to call each other beautiful, creating a culture where men are comfortable giving and recieving real compliments.</p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "text",
+      "x": 130,
+      "y": 2275,
+      "w": 779,
+      "h": 150,
+      "z": 308,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "right",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>Unique to the Brand:</p>\n<p>I felt that Dove is the only brand that has the cultural relevance and previously-established platform to be considered an authority voice on beauty making them the only brand that could successfully pull this campaign off. Other men’s brands like Old Spice wouldn’t have the previously-established platform to be credible on embracing beauty, whereas men’s mental health focused brands like Happy Paul don’t have the relevance to create a widespread cultural change. </p>\n<p>&nbsp;</p>"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "bryce-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bryce Peterson's portfolio, rebuilt from Readymag as a plain static site.",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "build:preview": "node src/build.mjs --preview",
+    "dev": "node src/build.mjs && node src/serve.mjs",
+    "import": "python3 tools/import_readymag.py https://bryceandrewpeterson.com"
+  },
+  "engines": { "node": ">=18" }
+}

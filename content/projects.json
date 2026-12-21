@@ -1,0 +1,83 @@
+{
+  "_about": "One entry per project. 'page' is the file in content/pages/. 'results' holds candidate resume bullets: status is 'suggested' until Bryce picks it ('picked') or drops it ('dropped'). Only picked results go on the resume.",
+  "projects": [
+    {
+      "slug": "nsac-campaign",
+      "page": "nsac-campaign",
+      "title": "AAF NSAC campaign for the NFL",
+      "client": "NFL (AAF National Student Advertising Competition)",
+      "hook": "aaf District Champion 2026",
+      "group": "featured",
+      "year": 2026,
+      "role": "Research lead, Director of Testing, presenter",
+      "results": [
+        { "text": "Won the AAF NSAC district competition (2026) on a team of 40+ strategists and creatives.", "status": "suggested" },
+        { "text": "Led a team of 6 through primary research (interviews, focus groups, surveys, school district calls) and secondary research (Statista, Mintel, MRI Simmons, Meltwater).", "status": "suggested" },
+        { "text": "As Director of Testing, led a team of 5 to set campaign KPIs, test creative with the target audience and analyze results.", "status": "suggested" },
+        { "text": "One of four students chosen to deliver the 20-minute pitch to a live judging panel.", "status": "suggested" }
+      ]
+    },
+    {
+      "slug": "dove-campaign",
+      "page": "dove-campaign",
+      "title": "Call Your Boys Beautiful",
+      "client": "Dove",
+      "hook": "Where does a beauty brand belong in the AI image conversation?",
+      "group": "featured",
+      "role": "Strategist",
+      "results": [
+        { "text": "Reframed Dove's AI challenge around men's comparison culture and built a multi-channel campaign, \"Call Your Boys Beautiful\".", "status": "suggested" }
+      ]
+    },
+    {
+      "slug": "nba-campaign",
+      "page": "nba-campaign",
+      "title": "NBA x Philharmonic Orchestra",
+      "client": "NBA",
+      "hook": "Can a live orchestra stop a stream of pirates?",
+      "group": "featured",
+      "role": "Strategist",
+      "results": [
+        { "text": "Ran a primary survey showing 51.3% of respondents felt a live orchestra would make an NBA game more exciting.", "status": "suggested" }
+      ]
+    },
+    {
+      "slug": "whiskas-campaign",
+      "page": "whiskas-campaign",
+      "title": "Whiskas Young Ones",
+      "client": "Whiskas",
+      "hook": "What happens when you don't try to turn over all the stones?",
+      "group": "learned-from",
+      "results": []
+    },
+    {
+      "slug": "una-usa-campaign",
+      "page": "una-usa-campaign",
+      "title": "UNA-USA Student Effies",
+      "client": "UNA-USA",
+      "hook": "Can the brand act on your insight?",
+      "group": "learned-from",
+      "results": [
+        { "text": "Received strong feedback on the campaign insight from the Student Effies judging panel.", "status": "suggested" }
+      ]
+    },
+    {
+      "slug": "minecraft-campaign",
+      "page": "minecraft-campaign",
+      "title": "Minecraft spec campaign",
+      "client": "Minecraft",
+      "hook": "It may be cool, but does it actually solve a business problem?",
+      "group": "learned-from",
+      "results": []
+    },
+    {
+      "slug": "nothing-campaign",
+      "page": "nothing-campaign",
+      "title": "Nothing D&AD campaign",
+      "client": "Nothing",
+      "hook": "What happens when you don't read your emails carefully?",
+      "group": "learned-from",
+      "results": []
+    }
+  ]
+}

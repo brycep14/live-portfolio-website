@@ -1,0 +1,232 @@
+{
+  "slug": "whiskas-campaign",
+  "title": "Whiskas Campaign",
+  "width": 1024,
+  "height": 1344,
+  "background": "#ffffff",
+  "blocks": [
+    {
+      "type": "image",
+      "x": 656,
+      "y": 24,
+      "w": 224,
+      "h": 224,
+      "z": 301,
+      "src": "/img/7687dcc1-b81ce2.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 105,
+      "y": 104,
+      "w": 480,
+      "h": 42,
+      "z": 302,
+      "style": {
+        "color": "#2f63cb",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px"
+      },
+      "html": "<p>What happens when you don’t turn over all the stones? </p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "text",
+      "x": 300,
+      "y": 117,
+      "w": 480,
+      "h": 42,
+      "z": 303,
+      "style": {
+        "color": "#000000",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px"
+      },
+      "html": "<p>Whiskas Young Ones Campaign</p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "text",
+      "x": 143,
+      "y": 209,
+      "w": 624,
+      "h": 106,
+      "z": 304,
+      "style": {
+        "color": "#2f63cb",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px"
+      },
+      "html": "<p>The tripping stone: </p>\n<p style=\"color:#000000\"><span style=\"color:#000000\">During the process of researching on how to combat the online narrative that Whiskas kills cats, I drew inspiration from the behavior between owners and their pets where owners would pretend to talk for their pets, giving them their own personalities and voices. </span></p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "image",
+      "x": 754,
+      "y": 248,
+      "w": 160,
+      "h": 103,
+      "z": 311,
+      "src": "/img/07fc1e93-6e5dbe.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 195,
+      "y": 346,
+      "w": 168,
+      "h": 174,
+      "z": 312,
+      "src": "/img/8cc5bc6b-3e5795.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 417,
+      "y": 403,
+      "w": 480,
+      "h": 90,
+      "z": 305,
+      "style": {
+        "color": "#000000",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "right",
+        "line-height": "16px"
+      },
+      "html": "<p>My insight was that the voice most trusted by cat parents was the one they give their pets, and since Whiskas’ purpose to is let cats purr, they had a perfect segway into focusing on the voices of pets. </p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "image",
+      "x": 656,
+      "y": 521,
+      "w": 202,
+      "h": 182,
+      "z": 313,
+      "src": "/img/549411af-ec1488.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 104,
+      "y": 559,
+      "w": 480,
+      "h": 106,
+      "z": 306,
+      "style": {
+        "color": "#000000",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px"
+      },
+      "html": "<p>However, upon finding this, I neglected to continue exploring other potential options, until one day I found an article detailing that cats often die from not receiving proper vet care, since they aren’t as vocal and obvious about their pain as other pets like dogs.</p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "image",
+      "x": 195,
+      "y": 703,
+      "w": 169,
+      "h": 169,
+      "z": 314,
+      "src": "/img/27cd6997-df2f1a.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 430,
+      "y": 754,
+      "w": 480,
+      "h": 90,
+      "z": 307,
+      "style": {
+        "color": "#000000",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "right",
+        "line-height": "16px"
+      },
+      "html": "<p>Because I didn’t turn this stone, we missed out on the perfect opportunity to direct our talking insight towards the real threat to cats, which would have better addressed the business challenge presented by Whiskas. </p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "image",
+      "x": 611,
+      "y": 856,
+      "w": 183,
+      "h": 236,
+      "z": 315,
+      "src": "/img/f00e530e-35b2a7.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 105,
+      "y": 910,
+      "w": 480,
+      "h": 106,
+      "z": 308,
+      "style": {
+        "color": "#2f63cb",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px"
+      },
+      "html": "<p>How the idea turned out: </p>\n<p style=\"color:#000000\"><span style=\"color:#000000\">Our “Let Them Speak” idea that came from our initial insight did not win any awards and fell short of the potential impact that solving a deeper challenge would have had. </span></p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "image",
+      "x": 196,
+      "y": 993,
+      "w": 168,
+      "h": 190,
+      "z": 316,
+      "src": "/img/65e4d9cd-6537ac.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 416,
+      "y": 1122,
+      "w": 480,
+      "h": 74,
+      "z": 309,
+      "style": {
+        "color": "#2f63cb",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "right",
+        "line-height": "16px"
+      },
+      "html": "<p>What I learned: </p>\n<p style=\"color:#000000\"><span style=\"color:#000000\">Just because you find an insight doesn’t mean there are no more stones to turn.</span></p>\n<p style=\"text-align:left\">&nbsp;</p>"
+    },
+    {
+      "type": "text",
+      "x": 196,
+      "y": 1213,
+      "w": 480,
+      "h": 74,
+      "z": 310,
+      "style": {
+        "color": "#2f63cb",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "16px"
+      },
+      "html": "<p>How I’ve adapted: </p>\n<p style=\"color:#000000\"><span style=\"color:#000000\">Now when finding an insight, I continue to look for ways to connect it to solving deeper consumer problems.</span></p>\n<p>&nbsp;</p>"
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "slug": "nba-campaign",
+  "title": "NBA Campaign",
+  "width": 1024,
+  "height": 2172,
+  "background": "#ffffff",
+  "blocks": [
+    {
+      "type": "image",
+      "x": 81,
+      "y": 91,
+      "w": 120,
+      "h": 65,
+      "z": 301,
+      "hover": true,
+      "src": "/img/5f9fae3f-d368ec.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 273,
+      "y": 104,
+      "w": 480,
+      "h": 64,
+      "z": 302,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>Business challenge: NBA viewership is declining as stream pirating is on the rise. </p>\n<p style=\"text-align:left\">&nbsp;</p>"
+    },
+    {
+      "type": "text",
+      "x": 53,
+      "y": 214,
+      "w": 545,
+      "h": 150,
+      "z": 303,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>The simple solution: why can’t we just do the easiest thing and make a post saying ‘stop pirating our streams’?</p>\n<p>I found that if we did that, no one would care. There are already plenty of materials telling people not to pirate but they do it anyway because they don’t feel the content justifies the price. Instead, we need to make the NBA an experience that Gen Z feels is worth paying for. </p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "image",
+      "x": 117,
+      "y": 351,
+      "w": 247,
+      "h": 221,
+      "z": 324,
+      "rock": true,
+      "src": "/img/e37845fd-e792be.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 455,
+      "y": 377,
+      "w": 480,
+      "h": 128,
+      "z": 304,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>Landscape: Watching the NBA has become more complicated than ever. To watch all of your teams games, you need to own on average 5 streaming platforms costing $600 a year. Those streaming deals create more revenue for teams and players, but leave fans frustrated and turning to more ‘yo-ho-ho’ ways to watch the games.</p>\n<p style=\"text-align:left\">&nbsp;</p>"
+    },
+    {
+      "type": "text",
+      "x": 137,
+      "y": 444,
+      "w": 195,
+      "h": 76,
+      "z": 310,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>“It’s just too much money for everything man”</p>\n<p> - Eddie J, 23</p>"
+    },
+    {
+      "type": "image",
+      "x": 425.9,
+      "y": 462.5,
+      "w": 343.6,
+      "h": 320.7,
+      "z": 325,
+      "rotate": -49,
+      "rock": true,
+      "src": "/img/9e37be77-6d0ff8.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 467,
+      "y": 581,
+      "w": 286,
+      "h": 108,
+      "z": 312,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>“30% of viewers aged 18–24 report regularly pirating sports, compared to just 4% of those 35+. That is a generational shift in perceived value” </p>\n<p><a href=\"https://econreview.studentorg.berkeley.edu/the-nbas-paradox-fewer-viewers-bigger-paydays/#:~:text=Exacerbating%20the%20problem%2C%20piracy%20has,The%20Revenue%20Paradox\" target=\"_blank\" rel=\"noopener\">Econ Review</a></p>"
+    },
+    {
+      "type": "image",
+      "x": -39,
+      "y": 605,
+      "w": 480,
+      "h": 320,
+      "z": 326,
+      "rock": true,
+      "src": "/img/d96bbd44-006182.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 78,
+      "y": 741,
+      "w": 260,
+      "h": 92,
+      "z": 311,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>“Is anyone dreading figuring out how to watch all the NBA games this year with multiple subscription services needed” </p>\n<p>Reddit</p>"
+    },
+    {
+      "type": "text",
+      "x": 404,
+      "y": 741,
+      "w": 480,
+      "h": 184,
+      "z": 305,
+      "style": {
+        "color": "#2f63cb",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "right",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>Insights:</p>\n<p>&nbsp;</p>\n<p style=\"color:#2b1b1b\"><span style=\"color:#2b1b1b\">The NBA has become easier to watch by pirating it instead of paying for it</span></p>\n<p>&nbsp;</p>\n<p style=\"color:#2b1b1b\"><span style=\"color:#2b1b1b\">Watching the NBA legally doesn’t feel worth the hassle when they demand a royal price to watch their content, but don’t provide a royal experience</span></p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "image",
+      "x": 78,
+      "y": 898,
+      "w": 261,
+      "h": 38,
+      "z": 314,
+      "src": "/img/3bd76d1a-3cf247.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 683.6,
+      "y": 902.1,
+      "w": 274,
+      "h": 193,
+      "z": 328,
+      "rotate": 36,
+      "rock": true,
+      "src": "/img/77a65244-e77271.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 269,
+      "y": 929,
+      "w": 264,
+      "h": 198,
+      "z": 327,
+      "rock": true,
+      "src": "/img/5146cdc2-374c24.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 728,
+      "y": 951,
+      "w": 181,
+      "h": 76,
+      "z": 313,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>“It’s a signal of a weakening cultural grip” 3</p>\n<p><a href=\"https://econreview.studentorg.berkeley.edu/the-nbas-paradox-fewer-viewers-bigger-paydays/#:~:text=Exacerbating%20the%20problem%2C%20piracy%20has,The%20Revenue%20Paradox\" target=\"_blank\" rel=\"noopener\">Econ Review</a></p>"
+    },
+    {
+      "type": "text",
+      "x": 338,
+      "y": 966,
+      "w": 156,
+      "h": 108,
+      "z": 315,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>61% of Gen Z would pay for better quality, 56% for a better experience </p>\n<p><a href=\"https://review.content-science.com/gen-z-content-consumption-fact-sheet/#:~:text=What%20does%20Gen%20Z%20value,Bluestone%20PIM\" target=\"_blank\" rel=\"noopener\">Content Science Review</a></p>"
+    },
+    {
+      "type": "image",
+      "x": 117,
+      "y": 1127,
+      "w": 71,
+      "h": 74,
+      "z": 331,
+      "src": "/img/56bbafd4-61e868.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 183,
+      "y": 1132,
+      "w": 454,
+      "h": 64,
+      "z": 306,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px"
+      },
+      "html": "<p>Strategic Karen: Get NBA fans who don’t feel the NBA is worth paying for anymore to reshape their view on the NBA’s value by creating an experience that feels valuable.</p>"
+    },
+    {
+      "type": "text",
+      "x": 312,
+      "y": 1258,
+      "w": 480,
+      "h": 16,
+      "z": 307,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px"
+      },
+      "html": "<p>The Idea: An NBA X Philharmonic Orchestra Collab</p>"
+    },
+    {
+      "type": "image",
+      "x": 650,
+      "y": 1285,
+      "w": 277,
+      "h": 156,
+      "z": 323,
+      "src": "/img/a8f25936-e54b03.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 78,
+      "y": 1287,
+      "w": 273,
+      "h": 154,
+      "z": 319,
+      "src": "/img/d1802073-d1dcf2.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 364,
+      "y": 1287,
+      "w": 277,
+      "h": 156,
+      "z": 321,
+      "src": "/img/f8d15426-e54b03.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 213,
+      "y": 1456,
+      "w": 277,
+      "h": 156,
+      "z": 320,
+      "src": "/img/fcce2635-e54b03.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 516,
+      "y": 1456,
+      "w": 277,
+      "h": 156,
+      "z": 322,
+      "src": "/img/caa43fdf-e54b03.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 656,
+      "y": 1618,
+      "w": 274,
+      "h": 163,
+      "z": 332,
+      "rock": true,
+      "src": "/img/a77b24b1-3da7f0.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 78,
+      "y": 1625,
+      "w": 507,
+      "h": 106,
+      "z": 308,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px"
+      },
+      "html": "<p>Why it works:</p>\n<p>Gen Z is willing to pay, but only when the cost matches the value. By incorporating orchestras the NBA can tap into the association between symphony and high value production to make their games feel worth the royal hassle.</p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "text",
+      "x": 650,
+      "y": 1655,
+      "w": 286,
+      "h": 76,
+      "z": 316,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>More than 38% of Gen Z now gravitates toward interactions that carry emotional weight</p>\n<p><a href=\"https://compartes.com/blogs/journal/gen-z-s-and-luxury-gifting?srsltid=AfmBOop56xYZ24yAv_cl9PZy8M4k-7wH77z6I3lFYN4_0hKNgDKT3TYx\" target=\"_blank\" rel=\"noopener\"> Compartes</a></p>"
+    },
+    {
+      "type": "image",
+      "x": 25.4,
+      "y": 1693.0,
+      "w": 459,
+      "h": 257.1,
+      "z": 330,
+      "rotate": -15,
+      "rock": true,
+      "src": "/img/02ef231a-84bc91.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 481,
+      "y": 1755,
+      "w": 312,
+      "h": 225,
+      "z": 329,
+      "rock": true,
+      "src": "/img/76509b61-f1f417.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 93,
+      "y": 1768,
+      "w": 325,
+      "h": 124,
+      "z": 317,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>“Film soundtracks are deeply woven into [Gen Z’s] lives. Modern franchises rely heavily on symphonic scores — Marvel, Star Wars, Harry Potter, Lord of the Rings, and countless animated films” </p>\n<p><a href=\"https://www.lamiradasymphony.com/project/why-gen-z-is-rediscovering-classical-music-a-new-generation-is-falling-in-love-with-an-old-art-form/\" target=\"_blank\" rel=\"noopener\">LaMirada Symphony</a></p>"
+    },
+    {
+      "type": "text",
+      "x": 507,
+      "y": 1835,
+      "w": 273,
+      "h": 76,
+      "z": 318,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>51.3% of respondents agree that a live orchestra would enhance the excitement of an NBA game </p>\n<p>Primary Survey</p>"
+    },
+    {
+      "type": "text",
+      "x": 130,
+      "y": 2000,
+      "w": 754,
+      "h": 80,
+      "z": 309,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "16px"
+      },
+      "html": "<p>Unique to the brand: </p>\n<p>Watching the NBA has been described as “poetry in motion”. It has an elegance and an air to it that other major leagues don’t. The NBA also already has a strong online presence of edits cut to music, allowing it to capitalize on the opportunity to deepen that musical connection through orchestras, recapturing fan attention and loyalty.</p>"
+    }
+  ]
+}

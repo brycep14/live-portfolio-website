@@ -1,0 +1,121 @@
+{
+  "slug": "una-usa-campaign",
+  "title": "UNA-USA Campaign",
+  "width": 1024,
+  "height": 1344,
+  "background": "#ffffff",
+  "blocks": [
+    {
+      "type": "text",
+      "x": 208,
+      "y": 78,
+      "w": 480,
+      "h": 42,
+      "z": 301,
+      "style": {
+        "color": "#2f63cb",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px"
+      },
+      "html": "<p>Can the brand act on your insight?</p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "image",
+      "x": 702,
+      "y": 98,
+      "w": 156,
+      "h": 136,
+      "z": 307,
+      "src": "/img/e1a29d95-709afa.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 287,
+      "y": 104,
+      "w": 480,
+      "h": 42,
+      "z": 302,
+      "style": {
+        "color": "#000000",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px"
+      },
+      "html": "<p>UNA-USA Student Effie’s Campaign</p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "text",
+      "x": 78,
+      "y": 221,
+      "w": 480,
+      "h": 154,
+      "z": 303,
+      "style": {
+        "color": "#2f63cb",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px"
+      },
+      "html": "<p>The tripping stone: </p>\n<p style=\"color:#000000\"><span style=\"color:#000000\">When trying to solve the challenge of connecting the importance of the UNA-USA’s work to the daily lives of young Americans, I went full focus into what Gen Z cares about and what they stand to gain from involvement in UNA-USA, that I lost focus on where UNA-USA could actually implement the insights to bring the campaign to life.</span></p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "text",
+      "x": 456,
+      "y": 416,
+      "w": 480,
+      "h": 106,
+      "z": 304,
+      "style": {
+        "color": "#2f63cb",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "right",
+        "line-height": "16px"
+      },
+      "html": "<p>How the idea turned out:</p>\n<p style=\"color:#000000\"><span style=\"color:#000000\">I received great feedback from the Effie’s judging panel on my insight, but our idea didn’t make the final round as it wasn’t tightly connected to how UNA-USA could implement the idea and how it would live. </span></p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "text",
+      "x": 79,
+      "y": 585,
+      "w": 480,
+      "h": 74,
+      "z": 305,
+      "style": {
+        "color": "#2f63cb",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px"
+      },
+      "html": "<p>What I learned: </p>\n<p style=\"color:#000000\"><span style=\"color:#000000\">The insight is not the final answer. It’s the unlock that leads to the solution.</span></p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "text",
+      "x": 286,
+      "y": 739,
+      "w": 480,
+      "h": 106,
+      "z": 306,
+      "style": {
+        "color": "#2f63cb",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "16px"
+      },
+      "html": "<p>How I’ve adapted:</p>\n<p style=\"color:#000000\"><span style=\"color:#000000\">I try to visualize how my insights could live in a creative manner. If I can’t imagine how a creative might bring it to life in the context of the brand, I know I need to keep working on it or find a different angle.</span></p>\n<p>&nbsp;</p>"
+    }
+  ]
+}

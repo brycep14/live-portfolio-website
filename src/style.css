@@ -1,0 +1,63 @@
+/* Layout engine for collage pages.
+   Each block has design coordinates (--x, --y, --w, --h) on a canvas that is
+   --W design pixels wide. --u is the size of one design pixel on screen:
+   1px on wide screens, smaller on tablets so the whole collage fits. */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img{display:block}
+
+/* ---- header */
+.top{position:fixed;inset:0 0 auto;z-index:1000;height:40px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 20px;background:#fff;border-bottom:.5px solid var(--rule)}
+.brand{font-weight:600;font-size:22px;text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
+.top nav{display:flex;align-items:center;gap:10px;font-weight:600;font-size:16px;text-transform:uppercase;white-space:nowrap;color:#000}
+.top nav a:hover,.top nav a:focus-visible{color:var(--accent)}
+.dot{font-size:.8em}
+
+/* ---- canvas (tablet and desktop) */
+.canvas{--u:min(1px,calc(100vw / var(--W)));position:relative;width:calc(var(--W) * var(--u));height:calc(var(--H) * var(--u));margin:0 auto}
+.b{position:absolute;rotate:var(--r,0deg);left:calc(var(--x) * var(--u));top:calc(var(--y) * var(--u));width:calc(var(--w) * var(--u));height:calc(var(--h) * var(--u))}
+.anchor{position:absolute;top:calc(var(--y) * var(--u));scroll-margin-top:0}
+.b-image img{width:100%;height:100%;object-fit:cover}
+.b-text{height:auto;min-height:calc(var(--h) * var(--u));overflow-wrap:break-word}
+.b-text p{margin:0}
+.b-text{box-sizing:border-box}
+.b-text a:hover,.b-text a:focus-visible{color:var(--accent)}
+.b-text strong{font-weight:700}
+.grow{transition:transform .2s ease-out}
+.grow:hover,.grow:focus-visible{transform:scale(1.02)}
+
+/* rocks: click to roll them away and reveal what is underneath */
+.rock{border:0;padding:0;background:none;cursor:pointer;transition:opacity .5s ease-in-out,transform .5s ease-in-out}
+.rock:hover{transform:rotate(-2deg)}
+.rock.moved{opacity:0;pointer-events:none;transform:translateX(30px) rotate(25deg)}
+
+/* video */
+.b-video{background:#000;overflow:hidden}
+.yt{all:unset;cursor:pointer;display:block;position:relative;width:100%;height:100%}
+.yt img{width:100%;height:100%;object-fit:cover}
+.b-video iframe,.b-video video{width:100%;height:100%;border:0;display:block}
+.play{position:absolute;inset:0;margin:auto;width:56px;height:56px;border-radius:50%;background:rgba(0,0,0,.6)}
+.play::after{content:"";position:absolute;left:22px;top:17px;border-style:solid;border-width:11px 0 11px 18px;border-color:transparent transparent transparent #fff}
+.yt-card,.video-missing{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px;padding:12px;color:#fff;font-size:calc(13 * var(--u));font-weight:600;text-align:center}
+.video-missing{background:#ddd;color:#555}
+
+/* ---- phone: blocks flow top to bottom in reading order */
+@media (max-width:700px){
+  .top{height:auto;min-height:40px;flex-wrap:wrap;padding:8px 14px;gap:4px 12px}
+  .brand{font-size:18px}
+  .top nav{font-size:12px;gap:6px;flex-wrap:wrap}
+  .canvas{--u:1px;width:auto;height:auto;display:flex;flex-direction:column;gap:18px;padding:96px 18px 64px}
+  .b,.anchor{position:relative;left:auto;top:auto;height:auto;min-height:0}
+  .b{width:min(100%,calc(var(--w) * 1px));align-self:var(--a);order:var(--o)}
+  .b-text p{line-height:1.3!important}
+  .anchor{display:block;height:0;scroll-margin-top:90px;order:var(--o)}
+  .b-text{width:100%;align-self:stretch}
+  .b-image img{height:auto;max-height:70vh}
+  .b-video{aspect-ratio:var(--w) / var(--h)}
+  .b-shape{display:none}
+  .rock{width:min(60%,calc(var(--w) * 1px))}
+  .rock.moved{display:none}
+}

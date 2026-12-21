@@ -1,0 +1,317 @@
+{
+  "slug": "nsac-campaign",
+  "title": "NSAC Campaign",
+  "width": 1024,
+  "height": 2450,
+  "background": "#ffffff",
+  "blocks": [
+    {
+      "type": "image",
+      "x": 85,
+      "y": 78,
+      "w": 90,
+      "h": 123,
+      "z": 309,
+      "src": "/img/Image-1a54a77a-a7de-439e-8844-b2deac058e5c.svg",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 557,
+      "y": 91,
+      "w": 262,
+      "h": 169,
+      "z": 311,
+      "src": "/img/1c46600b-9815c8.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 215,
+      "y": 106,
+      "w": 240,
+      "h": 65,
+      "z": 310,
+      "src": "/img/ae6d25bd-279daf.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 793,
+      "y": 221,
+      "w": 182,
+      "h": 242,
+      "z": 312,
+      "src": "/img/c917da34-478868.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 91,
+      "y": 242,
+      "w": 442,
+      "h": 102,
+      "z": 301,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>This was certainly the biggest project I’ve worked on, as I devoted hundreds of hours to it while having a mix of over 40 other strategists and creatives on the team. I could talk about what I learned from this project for hours, but for this portfolio I’ll stick to the highlights:\n</p>"
+    },
+    {
+      "type": "image",
+      "x": 585,
+      "y": 277,
+      "w": 222,
+      "h": 130,
+      "z": 313,
+      "src": "/img/fb953899-06d00c.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 63,
+      "y": 431,
+      "w": 205,
+      "h": 273,
+      "z": 315,
+      "src": "/img/7a324b63-c16303.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 299,
+      "y": 444,
+      "w": 494,
+      "h": 128,
+      "z": 302,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>Throughout the process I led a team of 6 in conducting primary research including one on one interviews, focus groups, surveys, and calls with school districts as well as analysing secondary data sources including: Statistia, Mintel, MRI Simmons, Meltwater, online articles, and social media. </p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "image",
+      "x": 620,
+      "y": 511,
+      "w": 360,
+      "h": 360,
+      "z": 319,
+      "rotate": -31,
+      "rock": true,
+      "src": "/img/37121f5a-35aba6.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 268,
+      "y": 597,
+      "w": 330,
+      "h": 196,
+      "z": 314,
+      "src": "/img/55259bc8-c2a5dc.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 664,
+      "y": 652,
+      "w": 272,
+      "h": 128,
+      "z": 303,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>Highlight: we found a tension between the support adults think teens are getting and the support teens feel they receive that became the basis for our strategy. </p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "text",
+      "x": 53,
+      "y": 832,
+      "w": 480,
+      "h": 70,
+      "z": 304,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>I was also Director of Testing. I lead another team of 5 in setting project KPIs, determined how we would measure for KPIs, analyzing our creative with our target audience, and analyzing results. </p>"
+    },
+    {
+      "type": "image",
+      "x": 130,
+      "y": 923,
+      "w": 183,
+      "h": 274,
+      "z": 324,
+      "src": "/img/9e9c4e79-ae416d.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 676,
+      "y": 927,
+      "w": 309.3,
+      "h": 360,
+      "z": 323,
+      "src": "/img/8ae994fc-245e48.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 351,
+      "y": 936,
+      "w": 275,
+      "h": 230,
+      "z": 320,
+      "rock": true,
+      "src": "/img/c7ba1579-807136.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 366,
+      "y": 1029,
+      "w": 260,
+      "h": 102,
+      "z": 305,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "center",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>Highlight: Getting to hear firsthand kids and their parents talk about how much they loved our idea and how it felt like it could bring them together </p>"
+    },
+    {
+      "type": "image",
+      "x": 78,
+      "y": 1274,
+      "w": 179,
+      "h": 253,
+      "z": 316,
+      "src": "/img/3877d993-c2d938.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 377,
+      "y": 1318,
+      "w": 585,
+      "h": 86,
+      "z": 306,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "right",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>I was one of four students chosen to present our campaign. I got to prepare the slides and script, practice with the team, and then give the 20 minute presentation for a live panel of judges. I also was ordained as a slide clicker, as my teammates trusted me to stay focused and remember our transition points. </p>"
+    },
+    {
+      "type": "image",
+      "x": 403,
+      "y": 1456,
+      "w": 234,
+      "h": 286,
+      "z": 318,
+      "src": "/img/94b4bdd5-98cbca.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 30,
+      "y": 1625,
+      "w": 334,
+      "h": 209,
+      "z": 321,
+      "rock": true,
+      "src": "/img/6dd76f5c-69b442.webp",
+      "alt": ""
+    },
+    {
+      "type": "image",
+      "x": 774,
+      "y": 1625,
+      "w": 188,
+      "h": 282,
+      "z": 317,
+      "src": "/img/30054a30-c36b69.webp",
+      "alt": ""
+    },
+    {
+      "type": "text",
+      "x": 68,
+      "y": 1674,
+      "w": 259,
+      "h": 112,
+      "z": 307,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>Highlight: We won districts, with the judges saying they loved our energy and our passion for the project in our presentation. </p>\n<p>&nbsp;</p>"
+    },
+    {
+      "type": "video",
+      "x": 143,
+      "y": 1885,
+      "w": 205,
+      "h": 375,
+      "z": 322,
+      "provider": "file",
+      "note": "Uploaded video: add the file to public/video/ and set src"
+    },
+    {
+      "type": "text",
+      "x": 403,
+      "y": 2024,
+      "w": 480,
+      "h": 96,
+      "z": 308,
+      "style": {
+        "color": "#2b1b1b",
+        "font-size": "14px",
+        "font-style": "normal",
+        "font-weight": "600",
+        "text-align": "left",
+        "line-height": "16px",
+        "padding-top": "6px"
+      },
+      "html": "<p>In total, this project built a lot of my knowledge foundations as a strategist. I would love to share more about what I learned through the process, so feel free to reach out and ask me whatever questions you have! </p>\n<p>&nbsp;</p>"
+    }
+  ]
+}

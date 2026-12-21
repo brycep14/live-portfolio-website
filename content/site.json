@@ -1,0 +1,28 @@
+{
+  "name": "Bryce Peterson",
+  "title": "Bryce Peterson | Brand Strategist",
+  "description": "Portfolio of Bryce Peterson, a brand strategist leaving no stone unturned. Campaign work for Dove, the NBA, the AAF NSAC and more.",
+  "url": "https://bryceandrewpeterson.com",
+  "font": {
+    "family": "IBM Plex Mono",
+    "stylesheet": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&display=swap"
+  },
+  "colors": {
+    "ink": "#2b1b1b",
+    "accent": "#2f63cb",
+    "background": "#ffffff",
+    "rule": "#151515"
+  },
+  "header": {
+    "brand": "Bryce Peterson",
+    "links": [
+      { "label": "Work", "href": "/#work" },
+      { "label": "About me", "href": "/#about" },
+      { "label": "Strategy influences", "href": "/#influences" },
+      { "label": "Contact", "href": "/#contact" }
+    ]
+  },
+  "anchors": {
+    "home": { "work": 0, "about": 1050, "influences": 1853, "contact": 2375 }
+  }
+}
