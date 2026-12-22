@@ -79,7 +79,9 @@ function renderBlock(b, link, ord = 0) {
     if (b.src) {
       return `<div class="${cls}" style="${pos}"><video src="${esc(link(b.src))}" controls playsinline preload="metadata"></video></div>`;
     }
-    return `<div class="${cls} video-missing" style="${pos}"><span class="play" aria-hidden="true"></span><span>Video goes here</span></div>`;
+    // No video file yet: show nothing on the live site. Add the file to
+    // public/video/ and set "src" on the block to make it appear.
+    return "";
   }
   return "";
 }
